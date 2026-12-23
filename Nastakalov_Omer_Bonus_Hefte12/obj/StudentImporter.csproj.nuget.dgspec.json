@@ -1,0 +1,67 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\Omer\\source\\repos\\Nastakalov_Omer_Bonus_Hefte12\\StudentImporter.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\Omer\\source\\repos\\Nastakalov_Omer_Bonus_Hefte12\\StudentImporter.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Omer\\source\\repos\\Nastakalov_Omer_Bonus_Hefte12\\StudentImporter.csproj",
+        "projectName": "StudentImporter",
+        "projectPath": "C:\\Users\\Omer\\source\\repos\\Nastakalov_Omer_Bonus_Hefte12\\StudentImporter.csproj",
+        "packagesPath": "C:\\Users\\Omer\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Omer\\source\\repos\\Nastakalov_Omer_Bonus_Hefte12\\obj\\",
+        "projectStyle": "PackageReference",
+        "skipContentFileWrite": true,
+        "UsingMicrosoftNETSdk": false,
+        "configFilePaths": [
+          "C:\\Users\\Omer\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net48"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net48": {
+            "framework": "net48",
+            "projectReferences": {}
+          }
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net48": {
+          "framework": "net48",
+          "dependencies": {
+            "Newtonsoft.Json": {
+              "target": "Package",
+              "version": "[13.0.3, )"
+            }
+          }
+        }
+      },
+      "runtimes": {
+        "win": {
+          "#import": []
+        },
+        "win-arm64": {
+          "#import": []
+        },
+        "win-x64": {
+          "#import": []
+        },
+        "win-x86": {
+          "#import": []
+        }
+      }
+    }
+  }
+}

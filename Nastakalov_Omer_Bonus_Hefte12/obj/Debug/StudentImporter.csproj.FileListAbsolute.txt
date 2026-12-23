@@ -1,0 +1,10 @@
+C:\Users\Omer\source\repos\Nastakalov_Omer_Bonus_Hefte12\bin\Debug\students.json
+C:\Users\Omer\source\repos\Nastakalov_Omer_Bonus_Hefte12\bin\Debug\StudentImporter.exe.config
+C:\Users\Omer\source\repos\Nastakalov_Omer_Bonus_Hefte12\bin\Debug\StudentImporter.exe
+C:\Users\Omer\source\repos\Nastakalov_Omer_Bonus_Hefte12\bin\Debug\StudentImporter.pdb
+C:\Users\Omer\source\repos\Nastakalov_Omer_Bonus_Hefte12\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Omer\source\repos\Nastakalov_Omer_Bonus_Hefte12\obj\Debug\StudentImporter.csproj.AssemblyReference.cache
+C:\Users\Omer\source\repos\Nastakalov_Omer_Bonus_Hefte12\obj\Debug\StudentImporter.csproj.CoreCompileInputs.cache
+C:\Users\Omer\source\repos\Nastakalov_Omer_Bonus_Hefte12\obj\Debug\StudentI.99C6FFB9.Up2Date
+C:\Users\Omer\source\repos\Nastakalov_Omer_Bonus_Hefte12\obj\Debug\StudentImporter.exe
+C:\Users\Omer\source\repos\Nastakalov_Omer_Bonus_Hefte12\obj\Debug\StudentImporter.pdb
